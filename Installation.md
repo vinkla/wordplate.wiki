@@ -17,11 +17,14 @@ composer create-project wordplate/wordplate
 
 ### Install WordPress
 
-Open up your browser and visit the project URL with `/wordpress/wp-admin/install.php` to install WordPress.
+Open up your browser and visit the project URL to install WordPress.
+> Please note that if you aren't running your installation from the root you'll have to update [WP_CONTENT_URL](wp-config.php) in `wp-config.php`.
+
+### Install Elixir
+
+Please visit the [Elixir documentation](http://laravel.com/docs/5.1/elixir#installation) for information on how to [install](http://laravel.com/docs/5.1/elixir#installation) and [running](http://laravel.com/docs/5.1/elixir#running-elixir) Elixir.
 
 Thats it. We're done. Lets build stuff!
-
-> Please note that if you aren't running your installation from the root you'll have to update [WP_CONTENT_URL](wp-config.php) in `wp-config.php`.
 
 ## Server Requirements
 
