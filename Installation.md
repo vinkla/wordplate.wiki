@@ -7,30 +7,12 @@
 
 WordPlate utilizes [Composer](http://getcomposer.org) to manage its dependencies. So, before using WordPlate, you will need to make sure you have Composer installed on your machine.
 
-## Install WordPlate
-
-### Via WordPlate Installer
-
-First, download the WordPlate installer using Composer.
-
-```bash
-composer global require wordplate/installer:~1.0
-```
-
-Make sure to place the `~/.composer/vendor/bin` directory in your `$PATH` so the `wordplate` executable can be located by your system.
-
-Once installed, the simple `wordplate new` command will create a fresh WordPlate installation in the directory you specify. For instance, `wordplate new blog` would create a directory named `blog` containing a fresh WordPlate installation with all dependencies installed. This method of installation is much faster than installing via Composer:
-
-```bash
-wordplate new blog
-```
-
-### Via Composer Create-Project
+## Setup WordPlate
 
 You may also install WordPlate by issuing the Composer `create-project` command in your terminal:
 
 ```bash
-composer create-project wordplate/wordplate --prefer-dist
+composer create-project wordplate/wordplate
 ```
 
 ### Install WordPress
