@@ -6,6 +6,9 @@ Please read through these steps carefully to get you started using WordPlate.
 
 1. [Installation](installation)
 2. [Configuration](configuration)
+3. [Plate CLI](plate-cli)
+2. [Configuration](configuration)
+2. [Configuration](configuration)
 
 ## What is WordPlate?
 
@@ -19,3 +22,5 @@ WordPlate is not only built on top of WordPress. It also utilizes Laravel and Sy
 
 ##### Open Source
 Available for use under the MIT license. Want to help us make it better? We're open to pull requests!
+
+Do you want to now what's included? [Check it out!](whats-included)
