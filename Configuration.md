@@ -25,7 +25,7 @@ DB_HOST=localhost
 DB_NAME=wordplate
 DB_USER=homestead
 DB_PASSWORD=secret
-``
+```
 
 ## Accessing Configuration Values
 
