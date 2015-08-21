@@ -1,8 +1,3 @@
-- [Install Composer](#install-composer)
-- [Install WordPlate](#install-wordplate)
-- [Server Requirements](#server-requirements)
-- [Pretty URLs](#pretty-urls)
-
 ## Install Composer
 
 WordPlate utilizes [Composer](http://getcomposer.org) to manage its dependencies. So, before using WordPlate, you will need to make sure you have Composer installed on your machine.
