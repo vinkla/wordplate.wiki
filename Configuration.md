@@ -20,20 +20,20 @@ WordPlate needs almost no other configuration out of the box. You are free to ge
 
 Add the database credentials and [salts](https://api.wordpress.org/secret-key/1.1/salt) to the `.env` configuration environment file.
 
-{% highlight text %}
+```text
 DB_HOST=localhost
-DB_NAME=wordpress
+DB_NAME=wordplate
 DB_USER=homestead
 DB_PASSWORD=secret
-{% endhighlight %}
+``
 
 ## Accessing Configuration Values
 
 You may easily access your configuration values using the helper function from anywhere in your application:
 
-{% highlight php startinline %}
+```php
 $value = config('app.timezone');
-{% endhighlight %}
+```
 
 ## Mail
 
