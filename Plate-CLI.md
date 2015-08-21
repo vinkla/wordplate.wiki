@@ -2,17 +2,17 @@ Plate is the name of the command-line interface included with WordPlate. It prov
 
 ## Commands
 
-##### Listing All Available Commands
+#### Listing All Available Commands
 
-To view a list of all available Plate commands, you may use the list command:
+To view a list of all available Plate commands, you may use the list command.
 
 ```bash
 php plate list
 ```
 
-##### Generate Salts
+#### Generate Salts
 
-This command will generate new WordPress salts keys to the `.env` file:
+This command will generate new WordPress salts keys to the `.env` file.
 
 ```bash
 php plate salts:generate
