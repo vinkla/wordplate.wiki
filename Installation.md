@@ -4,7 +4,7 @@ WordPlate utilizes [Composer](http://getcomposer.org) to manage its dependencies
 
 ## Setup WordPlate
 
-You may also install WordPlate by issuing the Composer `create-project` command in your terminal:
+Install WordPlate by issuing the Composer `create-project` command in your terminal:
 
 ```bash
 composer create-project wordplate/wordplate
