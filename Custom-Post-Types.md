@@ -1,6 +1,10 @@
-Visit [Custom Post Type Class](https://github.com/jjgrainger/wp-custom-post-type-class) repository to read about adding custom post types. Custom post types can be added within the `public/themes/wordplate/includes/post-types` directory.
+First run this command at the root of your project to install the [Custom Post Type Class](https://github.com/jjgrainger/wp-custom-post-type-class):
 
-The boilerplate doesn't include a way to create custom fields. Instead use [Advanced Custom Fields](http://www.advancedcustomfields.com/). It is specified by default in our `composer.json` file since it is an awesome library.
+```bash
+composer require jjgrainger/wp-custom-post-type-class
+```
+
+Visit [Custom Post Type Class](https://github.com/jjgrainger/wp-custom-post-type-class) repository to read about adding custom post types. Custom post types can be added within the `public/themes/wordplate/includes/post-types` directory.
 
 ## Example
 In this example we show you how to setup a custom post type in WordPlate. 
