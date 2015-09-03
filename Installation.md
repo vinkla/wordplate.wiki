@@ -10,12 +10,12 @@ Install WordPlate by issuing the Composer `create-project` command in your termi
 composer create-project wordplate/wordplate
 ```
 
-###### Install WordPress
+##### Install WordPress
 
 Open up your browser and visit the project URL to install WordPress.
 > Please note that if you aren't running your installation from the root you'll have to update [WP_CONTENT_URL](wp-config.php) in `wp-config.php`.
 
-###### Install Elixir
+##### Install Elixir
 
 Please visit the [Elixir documentation](http://laravel.com/docs/5.1/elixir#installation) for information on how to [install](http://laravel.com/docs/5.1/elixir#installation) and [running](http://laravel.com/docs/5.1/elixir#running-elixir) Elixir.
 
@@ -30,11 +30,11 @@ The WordPlate framework has a few system requirements:
 
 ## Pretty URLs
 
-###### Apache
+##### Apache
 
 The framework ships with a `public/.htaccess` file that is used to allow URLs without `index.php`. If you use Apache to serve your WordPlate application, be sure to enable the `mod_rewrite` module.
 
-###### Nginx
+##### Nginx
 
 On Nginx, the following directive in your site configuration will allow "pretty" URLs:
 
