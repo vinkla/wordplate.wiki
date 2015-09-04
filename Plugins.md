@@ -2,9 +2,13 @@ We are using [WordPress Packagist](http://wpackagist.org/) for plugins. To add a
 
 ```json
 {
-  "require": {
-    "wpackagist-plugin/wp-sweep": "~1.0"
-  }
+	"require": {
+		"wpackagist-plugin/wp-sweep": "~1.0",
+		"wpackagist-plugin/advanced-custom-fields": "~4.0",
+		"wpackagist-plugin/tiny-compress-images": "~1.0",
+		"wpackagist-plugin/wordpress-importer": "~0.6",
+		"wpackagist-plugin/wp-sweep": "~1.0"
+	}
 }
 ```
 
