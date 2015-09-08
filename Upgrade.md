@@ -1,4 +1,4 @@
-#### Upgrading To 3.0 From 2.0
+## Upgrading To 3.0 From 2.0
 
 Update the `wordplate/framework` version to `3.0.*` in your `composer.json` file.
 
@@ -18,6 +18,6 @@ new WordPlate\Foundation\Application(
 // After (3.0).
 app()->register();
 ````
-#### Upgrading To 2.5 From 2.4
+## Upgrading To 2.5 From 2.4
 
 Add `mail.php` file to the config folder with the following content [found in the GIT respository](https://github.com/wordplate/wordplate/blob/master/config/mail.php). 
