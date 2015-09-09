@@ -10,12 +10,12 @@ Remove the `config/pages.php` configuration file.
 
 Update WordPlate theme registration in `public/themes/wordplate/functions.php` file:
 ```php
-// Before (2.0).
+// Before (2.0)
 new WordPlate\Foundation\Application(
     realpath(ABSPATH.'../../')
 );
 
-// After (3.0).
+// After (3.0)
 app()->register();
 ````
 ## Upgrading to 2.5 from 2.4
