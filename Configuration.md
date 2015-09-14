@@ -34,11 +34,3 @@ You may easily access your configuration values using the helper function from a
 ```php
 $value = config('app.timezone');
 ```
-
-## Mail
-
-Documentation coming soon…
-
-## Updates
-
-Documentation coming soon…
