@@ -1,4 +1,5 @@
 **Getting Started**  
+[Home](/)  
 [Installation](installation)  
 [Configuration](configuration)  
 [Plate CLI](plate-cli)  
