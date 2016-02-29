@@ -17,9 +17,6 @@ WordPlate is a [WordPress](https://github.com/WordPress/WordPress) boilerplate. 
 ##### Composer
 WordPlate builds on top of WordPress core and utilizes WordPress as its dependency through PHP Composer.
 
-##### Laravel & Symfony
-WordPlate is not only built on top of WordPress. It also utilizes Laravel and Symfony components.
-
 ##### Open Source
 Available for use under the MIT license. Want to help us make it better? We're open to pull requests!
 
@@ -32,7 +29,5 @@ WordPress as a dependency. Move your content out of WordPress core.
 A boilerplate theme filled with actions and filters to get the most out of WordPress.
 
 [Vance Lucas's](https://github.com/vlucas) great [PHP dotenv](https://github.com/vlucas/phpdotenv) package. Which loads environment variables from `.env` to `getenv()`, `$_ENV` and `$_SERVER` automagically.
-
-[Laravel's](http://laravel.com/) string and array [helper functions](http://laravel.com/docs/master/helpers). It gives use useful helpers that isn't included in PHP out of the box.
 
 [Roots](https://github.com/roots) [soil](https://github.com/roots/soil) plugin, clean up WordPress markup, use relative URLs, nicer search URLs, and disable trackbacks.
