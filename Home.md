@@ -5,11 +5,10 @@ Welcome to the WordPlate wiki! This wiki will guide you through all the things y
 Please read through these steps carefully to get you started using WordPlate.
 
 1. [Installation](installation)
-2. [Configuration](configuration)
-3. [Plate CLI](plate-cli)
-4. [Plugins](plugins)
-5. [Custom Post Types](custom-post-types)
-6. [Upgrade](upgrade)
+1. [Configuration](configuration)
+1. [Plugins](plugins)
+1. [Custom Post Types](custom-post-types)
+1. [Upgrade](upgrade)
 
 ## What is WordPlate?
 
