@@ -30,4 +30,4 @@ A boilerplate theme filled with actions and filters to get the most out of WordP
 
 [Vance Lucas's](https://github.com/vlucas) great [PHP dotenv](https://github.com/vlucas/phpdotenv) package. Which loads environment variables from `.env` to `getenv()`, `$_ENV` and `$_SERVER` automagically.
 
-[Roots](https://github.com/roots) [soil](https://github.com/roots/soil) plugin, clean up WordPress markup, use relative URLs, nicer search URLs, and disable trackbacks. If you like [Soil](https://roots.io/plugins/soil) we encourage you to buy it.
+[Soil](https://github.com/roots/soil) plugin, clean up WordPress markup, use relative URLs, nicer search URLs, and disable trackbacks. If you like [Soil](https://roots.io/plugins/soil) we encourage you to buy it.
