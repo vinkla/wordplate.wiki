@@ -8,13 +8,13 @@ Library configuration can be edited in the `config` directory.
 
 ## Setup
 
-The first thing you should do after installing WordPlate is set your application salts to a random strings. If you installed WordPlate via Composer, this key has probably already been set for you by the `salts:generate` command.
+The first thing you should do after installing WordPlate is set your application salts to a random strings. These should be added to your `.env` environment file.
 
 Typically, these strings should be 32 characters long. The strings can be set in the `.env` environment file. If you have not renamed the `.env.example` file to `.env`, you may do that now. **If the application salts is not set, your user sessions and other encrypted data will not be secure!**
 
 WordPlate needs almost no other configuration out of the box. You are free to get started developing! However, you may wish to review the `config/theme.php` file and its documentation. It contains several options such as `timezone` that you may wish to change according to your application.
 
-> **Note:** You should never have the `theme.debug` configuration option set to `true` for a production application.
+> **Note:** You should never have the `WP_ENV` variable set to `true` if you're running your application in .
 
 ## Environment
 
@@ -25,12 +25,4 @@ DB_HOST=localhost
 DB_NAME=wordplate
 DB_USER=homestead
 DB_PASSWORD=secret
-```
-
-## Accessing Configuration Values
-
-You may easily access your configuration values using the helper function from anywhere in your application:
-
-```php
-$value = config('app.timezone');
 ```
