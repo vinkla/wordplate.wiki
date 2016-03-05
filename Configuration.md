@@ -2,9 +2,6 @@ Library configuration can be edited in the `config` directory.
 
 - [Setup](#setup)
 - [Environment](#environment)
-- [Accessing Configuration Values](#accessing-configuration-values)
-- [Mail](#mail)
-- [Updates](#updates)
 
 ## Setup
 
