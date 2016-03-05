@@ -3,5 +3,3 @@
 [Installation](installation)  
 [Configuration](configuration)  
 [Plugins](plugins)  
-[Custom Post Types](custom-post-types)  
-[Upgrade](upgrade)  
