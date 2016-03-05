@@ -7,8 +7,6 @@ Please read through these steps carefully to get you started using WordPlate.
 1. [Installation](installation)
 1. [Configuration](configuration)
 1. [Plugins](plugins)
-1. [Custom Post Types](custom-post-types)
-1. [Upgrade](upgrade)
 
 ## What is WordPlate?
 
