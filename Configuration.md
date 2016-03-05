@@ -1,8 +1,3 @@
-Library configuration can be edited in the `config` directory.
-
-- [Setup](#setup)
-- [Environment](#environment)
-
 ## Setup
 
 The first thing you should do after installing WordPlate is set your application salts to a random strings. These should be added to your `.env` environment file.
